@@ -140,15 +140,20 @@ h3 { font-size: clamp(21px,2vw,33px); line-height: 1.2; text-wrap: balance }
 .audience-intro p { margin: 0; max-width: 50ch }
 .audience-section .cards {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: .8rem;
 }
 .audience-section .cards article {
+  grid-column: span 5;
   border: 1px solid #e1e2e5;
   border-radius: 12px;
   padding: 1rem 1rem 1rem 2.7rem;
   background: #f7f7f8;
 }
+.audience-section .cards article:nth-child(1),
+.audience-section .cards article:nth-child(4) { grid-column: span 7 }
+.audience-section .cards article:nth-child(1) { background: #fbe9e9; border-color: #edd7da }
+.audience-section .cards article:nth-child(4) { background: #f1f2f4 }
 .audience-section .cards h3 { font-size: clamp(17px, 1.5vw, 24px); text-wrap: pretty }
 .audience-section .cards article p { margin-top: .55rem; font-size: clamp(14px, 1.1vw, 17px); line-height: 1.5 }
 .audience-section .cards article::before { left: .9rem; top: 1.05rem; font-size: 1.2rem }
@@ -167,7 +172,7 @@ h3 { font-size: clamp(21px,2vw,33px); line-height: 1.2; text-wrap: balance }
   .audience-intro, .audience-section .cards { grid-template-columns: 1fr }
   .audience-intro { margin-bottom: 1rem; gap: .65rem }
   .audience-section .cards { gap: .55rem }
-  .audience-section .cards article { padding: .85rem .85rem .85rem 2.4rem }
+  .audience-section .cards article:nth-child(n) { grid-column: 1 / -1; padding: .85rem .85rem .85rem 2.4rem }
   .audience-section .cards article::before { left: .75rem; top: .9rem; font-size: 1.1rem }
 }
 article p, details p, #host p { margin-top: .8rem; text-wrap: pretty }
