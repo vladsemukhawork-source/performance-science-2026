@@ -157,8 +157,8 @@
       }, { threshold: 0.45 });
       document.querySelectorAll('.cta, .cards article, .social-links a').forEach(item => arrows.observe(item));
     }
-    const isClientReview = new URLSearchParams(location.search).get('view') === 'client-review';
-    if (location.protocol === 'file:' || isClientReview) {
+    // Keep sample stories confined to local and GitHub Pages design previews.
+    if (location.protocol === 'file:' || location.hostname === 'vladsemukhawork-source.github.io') {
       document.querySelector('[aria-labelledby="mentorship"]').hidden = false;
     }
     if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
