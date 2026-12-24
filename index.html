@@ -6,7 +6,7 @@
   <meta name="description" content="Join Roman Fomin, PhD, for a live review of the research and technology that shaped elite sport in 2026, followed by a live Q&A.">
   <title>Performance Science 2026 | Roman Fomin, PhD</title>
   <meta name="robots" content="noindex, nofollow">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=arrows2">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -18,7 +18,7 @@
       <a href="#host">Host</a>
       <a href="#details">Event details</a>
     </nav>
-    <a class="cta" href="https://www.drfomin.com/live-webinar-performance-science-2026-key-scientific-and-technological-breakthroughs">Register <span aria-hidden="true">↘</span></a>
+    <a class="cta" href="https://www.drfomin.com/live-webinar-performance-science-2026-key-scientific-and-technological-breakthroughs">Register <span aria-hidden="true"></span></a>
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="title">
@@ -31,7 +31,7 @@
         <h1 id="title"><span><i>Performance</i></span><span><i>Science <em>2026</em></i></span></h1>
         <p class="hook">What changed in elite sport—and what’s worth applying in 2027?</p>
         <p class="intro">December 29, 2026 · 2 PM PT / 5 PM ET<br>Live on Zoom · 60-minute review + 30-minute Q&amp;A</p>
-        <a class="cta" href="https://www.drfomin.com/live-webinar-performance-science-2026-key-scientific-and-technological-breakthroughs">Register · $150 <span aria-hidden="true">↘</span></a>
+        <a class="cta" href="https://www.drfomin.com/live-webinar-performance-science-2026-key-scientific-and-technological-breakthroughs">Register · $150 <span aria-hidden="true"></span></a>
       </div>
       <img class="hero-speaker" src="roman-fomin-ufc.png" alt="Roman Fomin, PhD" fetchpriority="high">
     </section>
@@ -84,7 +84,7 @@
                 <circle cx="5.4" cy="5.5" r="2" fill="white"/>
                 <path fill="white" d="M3.7 9h3.4v11.3H3.7zM9.4 9h3.3v1.55h.05c.47-.89 1.6-1.83 3.3-1.83 3.53 0 4.2 2.32 4.2 5.35v6.23h-3.49v-5.52c0-1.32-.03-3.04-1.86-3.04-1.86 0-2.14 1.45-2.14 2.95v5.61H9.4z"/>
               </svg>
-              LinkedIn <span aria-hidden="true">↗</span>
+              LinkedIn <span aria-hidden="true"></span>
             </a>
             <a href="https://www.instagram.com/dr.roman.fomin/" aria-label="Roman Fomin on Instagram">
               <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
@@ -103,17 +103,16 @@
                 </g>
                 <circle cx="17" cy="7" r="1.1" fill="white"/>
               </svg>
-              Instagram <span aria-hidden="true">↗</span>
+              Instagram <span aria-hidden="true"></span>
             </a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="band" aria-labelledby="mentorship">
+    <section class="band" aria-labelledby="mentorship" hidden>
       <div class="wrap section">
         <h2 id="mentorship">Mentorship with Dr. Fomin</h2>
-        <p id="preview-note">Preview only · Fictional testimonials with AI-generated portraits</p>
         <div class="stories">
           <article>
             <h3>My first staff briefing</h3>
@@ -145,12 +144,20 @@
     </section>
     <section class="closing" aria-labelledby="register">
       <div><h2 id="register">Join the live webinar</h2><p>December 29 · 2 PM PT / 5 PM ET<br>Zoom · $150 · 30-day access</p></div>
-      <a class="cta" href="https://www.drfomin.com/live-webinar-performance-science-2026-key-scientific-and-technological-breakthroughs">Register for the webinar <span aria-hidden="true">↘</span></a>
+      <a class="cta" href="https://www.drfomin.com/live-webinar-performance-science-2026-key-scientific-and-technological-breakthroughs">Register for the webinar <span aria-hidden="true"></span></a>
     </section>
   </main>
   <footer class="wrap">Roman Fomin, PhD</footer>
   <script>
-    if (location.protocol === 'file:') document.getElementById('preview-note').hidden = true;
+    if ('IntersectionObserver' in window && matchMedia('(hover: none), (pointer: coarse)').matches) {
+      const arrows = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+          entry.target.classList.toggle('in-view', entry.intersectionRatio >= 0.45);
+        }
+      }, { threshold: 0.45 });
+      document.querySelectorAll('.cta, .cards article, .social-links a').forEach(item => arrows.observe(item));
+    }
+    if (location.protocol === 'file:') document.querySelector('[aria-labelledby="mentorship"]').hidden = false;
     if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       const observer = new IntersectionObserver(entries => {
         const visible = entries.filter(entry => entry.isIntersecting);
