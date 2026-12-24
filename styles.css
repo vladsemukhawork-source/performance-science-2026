@@ -229,7 +229,7 @@ article p, details p, #host p { margin-top: .8rem; text-wrap: pretty }
 .stories article:nth-child(2) p::before { background-position: center }
 .stories article:nth-child(3) p::before { background-position: right center }
 .stories[hidden] { display: none }
-.recognition { grid-template-columns: minmax(0, 1fr) }
+.recognition { grid-template-columns: repeat(2, minmax(0, 1fr)) }
 .recognition-card blockquote { max-width: 82ch }
 .recognition-source {
   display: flex;
@@ -239,6 +239,7 @@ article p, details p, #host p { margin-top: .8rem; text-wrap: pretty }
   border-top: 1px solid #50515a;
   color: #cccdd3;
   font-size: .9rem;
+  margin-top: auto;
 }
 .recognition-source img { flex: 0 0 auto; border-radius: 10px }
 .recognition-source strong { display: block; margin-bottom: .2rem }
