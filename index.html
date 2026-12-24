@@ -157,7 +157,10 @@
       }, { threshold: 0.45 });
       document.querySelectorAll('.cta, .cards article, .social-links a').forEach(item => arrows.observe(item));
     }
-    if (location.protocol === 'file:') document.querySelector('[aria-labelledby="mentorship"]').hidden = false;
+    const isClientReview = new URLSearchParams(location.search).get('view') === 'client-review';
+    if (location.protocol === 'file:' || isClientReview) {
+      document.querySelector('[aria-labelledby="mentorship"]').hidden = false;
+    }
     if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       const observer = new IntersectionObserver(entries => {
         const visible = entries.filter(entry => entry.isIntersecting);
