@@ -175,6 +175,20 @@ article p, details p, #host p { margin-top: .8rem; text-wrap: pretty }
 .agenda article:has(img) { background: #212329; color: white; justify-content: start }
 .agenda img { margin: calc(-1 * var(--pad)) calc(-1 * var(--pad)) var(--pad); height: clamp(210px,22vw,380px); object-fit: cover; object-position: center 12% }
 #host .split { align-items: center }
+.certificate-section { background: #f6f1ee }
+.certificate-section .split { align-items: center; grid-template-columns: 42% 54% }
+.certificate-section p { margin-top: 1.2rem; max-width: 44ch }
+.certificate-example { margin: 0 }
+.certificate-example img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .4rem;
+  box-shadow: 0 12px 36px #28181a20;
+}
+@media (max-width: 850px) {
+  .certificate-section .split { grid-template-columns: 1fr }
+}
 .portrait { background: #efedef; border-radius: 1.2rem; overflow: hidden }
 .portrait img { display: block; width: 100%; height: auto }
 #host h2 { margin-block: 1.25rem }
