@@ -228,6 +228,22 @@ article p, details p, #host p { margin-top: .8rem; text-wrap: pretty }
 }
 .stories article:nth-child(2) p::before { background-position: center }
 .stories article:nth-child(3) p::before { background-position: right center }
+.stories[hidden] { display: none }
+.recognition { grid-template-columns: minmax(0, 1fr) }
+.recognition-card blockquote { max-width: 82ch }
+.recognition-source {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #50515a;
+  color: #cccdd3;
+  font-size: .9rem;
+}
+.recognition-source img { flex: 0 0 auto; border-radius: 10px }
+.recognition-source strong { display: block; margin-bottom: .2rem }
+.recognition-source a { display: inline-block; margin-top: .5rem; color: #ffadb2; text-underline-offset: .2em }
+.recognition-source a:hover { color: white }
 @media (max-width: 960px) {
   .stories { grid-template-columns: 1fr; margin-top: 1.5rem }
 }

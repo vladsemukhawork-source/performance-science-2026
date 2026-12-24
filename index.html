@@ -6,7 +6,7 @@
   <meta name="description" content="Join Roman Fomin, PhD, for a live review of the research and technology that shaped elite sport in 2026, followed by a live Q&A.">
   <title>Performance Science 2026 | Roman Fomin, PhD</title>
   <meta name="robots" content="noindex, nofollow">
-  <link rel="stylesheet" href="styles.css?v=audience2">
+  <link rel="stylesheet" href="styles.css?v=recognition1">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -112,10 +112,24 @@
       </div>
     </section>
 
-    <section class="band" aria-labelledby="mentorship" hidden>
+    <section class="band" aria-labelledby="mentorship">
       <div class="wrap section">
-        <h2 id="mentorship">Mentorship with Dr. Fomin</h2>
-        <div class="stories">
+        <h2 id="mentorship">What Others Say</h2>
+        <div class="stories recognition">
+          <article class="recognition-card">
+            <h3>Expertise in Sports Performance Innovation</h3>
+            <blockquote>“Our special thanks to Dr. Roman Fomin, PhD, […] for his subject matter expertise, scientific perspectives, expert assessment, and guidance throughout the development journey.”</blockquote>
+            <div class="recognition-source">
+              <img src="r10-labs.jpg" width="64" height="64" alt="R10 Labs logo" loading="lazy">
+              <div>
+                <strong>R10 Labs</strong>
+                <div>Developer of the Combat Sports Performance Intelligence platform</div>
+                <a href="https://www.linkedin.com/posts/r10labs-r10substrate-sportsperformance-share-7535109019284197376-R6ax/" target="_blank" rel="noopener noreferrer">View original post on LinkedIn <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="stories sample-stories" hidden>
           <article>
             <h3>My first staff briefing</h3>
             <blockquote>“I had ten slides of jump test results and three minutes with the coaches. Roman helped me cut it down to one chart and one question for the staff. By the end of my internship, I was leading that part of our Monday meeting.”</blockquote>
@@ -191,7 +205,7 @@
     }
     // Keep sample stories confined to local and GitHub Pages design previews.
     if (location.protocol === 'file:' || location.hostname === 'vladsemukhawork-source.github.io') {
-      document.querySelector('[aria-labelledby="mentorship"]').hidden = false;
+      document.querySelector('.sample-stories').hidden = false;
     }
     if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       const observer = new IntersectionObserver(entries => {
