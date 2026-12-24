@@ -7,8 +7,30 @@
   <title>Performance Science 2026 | Roman Fomin, PhD</title>
   <meta name="robots" content="noindex, nofollow">
   <link rel="stylesheet" href="styles.css?v=recognition1">
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2199786280626160');
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', {
+      content_name: 'Performance Science 2026',
+      content_type: 'product',
+      value: 150,
+      currency: 'USD'
+    });
+  </script>
+  <!-- End Meta Pixel Code -->
 </head>
 <body>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=2199786280626160&amp;ev=PageView&amp;noscript=1" alt=""></noscript>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="#main">Roman Fomin<span>, PhD</span></a>
@@ -195,6 +217,25 @@
     </div>
   </footer>
   <script>
+    const trackingParams = new URLSearchParams(location.search);
+    document.querySelectorAll('.cta').forEach(link => {
+      const destination = new URL(link.href);
+      for (const [key, value] of trackingParams) {
+        if (key.startsWith('utm_') || key === 'fbclid') {
+          destination.searchParams.set(key, value);
+        }
+      }
+      link.href = destination.href;
+      link.addEventListener('click', () => {
+        if (typeof fbq === 'function') {
+          fbq('trackCustom', 'RegisterClick', {
+            content_name: 'Performance Science 2026',
+            value: 150,
+            currency: 'USD'
+          });
+        }
+      });
+    });
     if ('IntersectionObserver' in window && matchMedia('(hover: none), (pointer: coarse)').matches) {
       const arrows = new IntersectionObserver(entries => {
         for (const entry of entries) {
