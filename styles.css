@@ -189,9 +189,16 @@ article p, details p, #host p { margin-top: .8rem; text-wrap: pretty }
 .agenda img { margin: calc(-1 * var(--pad)) calc(-1 * var(--pad)) var(--pad); height: clamp(210px,22vw,380px); object-fit: cover; object-position: center 12% }
 #host .split { align-items: center }
 .certificate-section { background: #f6f1ee }
-.certificate-section .split { align-items: center; grid-template-columns: 42% 54% }
-.certificate-section p { margin-top: 1.2rem; max-width: 44ch }
-.certificate-example { margin: 0 }
+.certificate-section .split {
+  align-items: center;
+  grid-template-columns: 1fr minmax(0, 440px);
+  gap: clamp(24px, 5vw, 80px);
+  padding-block: clamp(32px, 4vw, 58px);
+  max-width: 1160px;
+}
+.certificate-section h2 { font-size: clamp(26px, 3vw, 44px) }
+.certificate-section p { margin-top: .85rem; max-width: 44ch }
+.certificate-example { margin: 0; width: 100%; max-width: 440px; justify-self: center }
 .certificate-example img {
   display: block;
   width: 100%;
@@ -200,7 +207,8 @@ article p, details p, #host p { margin-top: .8rem; text-wrap: pretty }
   box-shadow: 0 12px 36px #28181a20;
 }
 @media (max-width: 850px) {
-  .certificate-section .split { grid-template-columns: 1fr }
+  .certificate-section .split { grid-template-columns: 1fr; gap: 24px }
+  .certificate-example { max-width: 320px }
 }
 .portrait { background: #efedef; border-radius: 1.2rem; overflow: hidden }
 .portrait img { display: block; width: 100%; height: auto }
