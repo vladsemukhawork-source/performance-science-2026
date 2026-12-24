@@ -155,6 +155,8 @@ h3 { font-size: clamp(21px,2vw,33px); line-height: 1.2; text-wrap: balance }
 .audience-section .cards article:last-of-type { grid-column: 1 / -1 }
 .audience-takeaway {
   grid-column: 1 / -1;
+  text-align: center;
+  text-wrap: balance;
   margin: 0;
   padding: .5rem 0 0;
   font-size: clamp(16px, 1.35vw, 20px);
