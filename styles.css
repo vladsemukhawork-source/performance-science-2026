@@ -115,7 +115,7 @@ nav a:hover { color: #ff9297 }
   line-height: 1.5;
 }
 .credentials span { text-wrap: balance }
-.credentials img { height: .96em; width: auto; vertical-align: -.1em; margin-left: .15em }
+.credentials .ufc-name { font-size: 1.15em; font-weight: 800; letter-spacing: .025em }
 .credentials strong { color: white }
 .live { display: flex; align-items: center; gap: .55rem; font-weight: 800; font-size: .9rem }
 .live::before { content: ''; width: 1.7rem; height: 3px; background: var(--red) }
