@@ -228,6 +228,19 @@ details[open] summary::after { transform: rotate(225deg) }
 .closing p { margin-top: 1rem }
 .closing .cta { flex-shrink: 0 }
 footer.wrap { width: 100%; padding: 2rem var(--edge) }
+.footer-row, .footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.2rem }
+.footer-row { justify-content: space-between; font-size: .9rem }
+.footer-row + .footer-row {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #464950;
+  color: #cecdd2;
+}
+.footer-links a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-underline-offset: .25em }
+.footer-links a:hover { color: #ffadb2 }
+@media (max-width: 700px) {
+  .footer-row { flex-direction: column; align-items: flex-start }
+}
 @media (prefers-reduced-motion:no-preference) {
   html { scroll-behavior: smooth }
   h1 i { animation: line .82s var(--ease) both }
