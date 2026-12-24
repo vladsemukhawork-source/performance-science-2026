@@ -215,7 +215,23 @@ article p, details p, #host p { margin-top: .8rem; text-wrap: pretty }
 .agenda article:is(:nth-child(1),:nth-child(5)) { background: #ffd3d4 }
 .agenda article:has(img) { background: #212329; color: white; justify-content: start }
 .agenda img { margin: calc(-1 * var(--pad)) calc(-1 * var(--pad)) var(--pad); height: clamp(210px,22vw,380px); object-fit: cover; object-position: center 12% }
-#host .split { align-items: center }
+#host .split {
+  align-items: center;
+  grid-template-areas: "portrait heading" "portrait bio";
+  grid-template-rows: 1fr 1fr;
+  row-gap: .8rem;
+}
+#host .portrait { grid-area: portrait }
+.host-heading { grid-area: heading; align-self: end }
+.host-bio { grid-area: bio; align-self: start }
+.host-bio > p { margin-top: 0 !important }
+@media (max-width: 850px) {
+  #host .split {
+    grid-template-areas: "heading" "portrait" "bio";
+    grid-template-rows: auto;
+    row-gap: 1.25rem;
+  }
+}
 .certificate-section { background: #f6f1ee }
 .certificate-section .split {
   align-items: center;
